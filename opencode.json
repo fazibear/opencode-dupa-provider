@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "duckai": {
+      "npm": "file:///Users/fazibear/dev/opencode-dupa-provider",
+      "name": "dupa",
+      "models": {
+        "dupa": {
+          "name": "dupa",
+          "limit": { "context": 128000, "output": 16384 }
+        },
+      }
+    }
+  }
+}
+

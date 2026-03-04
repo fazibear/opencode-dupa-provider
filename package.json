@@ -1,0 +1,11 @@
+{
+  "name": "ai-sdk-provider-duckduckgo",
+  "version": "1.0.0",
+  "description": "DuckDuckGo AI Chat provider for the Vercel AI SDK (OpenCode)",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "keywords": ["ai", "duckduckgo", "opencode", "ai-sdk-provider"]
+}
